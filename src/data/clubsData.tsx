@@ -10,7 +10,7 @@ const clubsData: Club[] = [
         positions: [
             {
                 role: 'Executive of Event Management',
-                period: { start: 'January 2026', end: 'Present' },
+                period: { start: 'Jan. 2026', end: 'Present' },
             },
             // {
             //     role: 'President',
@@ -34,7 +34,7 @@ const clubsData: Club[] = [
         positions: [
             {
                 role: 'Tech Executive',
-                period: { start: 'October 2026', end: 'Present' },
+                period: { start: 'Oct. 2026', end: 'Nov. 2026' },
             },
         ],
         logo: { name: 'SAIBC', file: 'saibc.png' },

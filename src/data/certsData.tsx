@@ -17,6 +17,11 @@ const certsData: Cert[] = [
         image: 'aws-artificial-intelligence-practitioner.png',
     },
     {
+        name: 'Google Cloud Computing Foundations: Cloud Computing Fundamentals',
+        issuer: 'Google Cloud',
+        image: 'google-cloud-computing-fundamentals.png',
+    },
+    {
         name: 'Mastering Docker: Containers, Networking, and Orchestration',
         issuer: 'CodeSignal',
         image: 'mastering-docker.png',

@@ -11,15 +11,24 @@ const withDescription = (project: Omit<Project, 'description'>): Project => ({
 
 const projectsData: Project[] = [
     {
+        name: 'Spam Detection API',
+        points: [
+            'A FastAPI backend serving a scikit-learn Naives Bayes classifier equipped with JWT, API key auth, Redis caching and Prometheus monitoring metrics',
+            'Deployed using Docker, Render, Upstash (Redis), Neon (Postgres) and Grafana Cloud',
+        ],
+        tags: ['Python', 'FastAPI', 'Scikit-learn', 'SQLAlchemy', 'Redis', 'Prometheus', 'Grafana', 'REST API', 'Machine Learning'],
+        image: 'spam-detection-api.png',
+        link: 'https://github.com/applejuice8/spam-detection-api',
+        featured: true,
+    },
+    {
         name: 'ML Model API',
         points: [
             'A FastAPI service serving a scikit-learn spam classifier (TF-IDF + MLPClassifier, tuned via RandomizedSearchCV) on the UCI SMS Spam Dataset.',
             'Implemented API key auth (Argon2id) and SQLAlchemy for secure, tracked model inference requests.',
         ],
         tags: ['Python', 'FastAPI', 'Scikit-learn', 'SQLAlchemy', 'REST API', 'Machine Learning'],
-        // Placeholder: borrows the eBay scraper picture until this project has its own screenshot.
-        image: 'ebay-scraper.png',
-        // The resume links this project to the eBay repo (a typo). This is the real repo.
+        image: 'ml-model-api.png',
         link: 'https://github.com/applejuice8/ml-model-api',
         featured: true,
     },
@@ -34,17 +43,7 @@ const projectsData: Project[] = [
         link: 'https://github.com/applejuice8/spam-classifier',
         featured: true,
     },
-    {
-        name: 'eBay Scraper',
-        points: [
-            'A Flask REST API with 4 interchangeable scraping backends in Python (Selenium, Playwright, Beautiful Soup) to extract and clean eBay product data.',
-            'Built a Bootstrap UI to demo the API and display scraping results.',
-        ],
-        tags: ['Python', 'Flask', 'Bootstrap', 'Selenium', 'Playwright', 'Beautiful Soup', 'REST API', 'Web Scraping'],
-        image: 'ebay-scraper.png',
-        link: 'https://github.com/applejuice8/ebay-scraper',
-        featured: true,
-    },
+
 ].map(withDescription)
 
 export default projectsData

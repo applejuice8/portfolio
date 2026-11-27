@@ -6,7 +6,7 @@ const educationData: Education[] = [
         programme: 'Bachelor of Science (Honours) in Computer Science',
         gradeLabel: 'CGPA',
         grade: '3.98 / 4.0',
-        period: { start: 'September 2024', end: 'Present', note: 'Expected: August 2027' },
+        period: { start: 'Sept. 2024', end: 'Present', note: 'Expected: Sept. 2027' },
         logos: [
             {
                 name: 'Sunway University',
@@ -25,7 +25,7 @@ const educationData: Education[] = [
         programme: 'Foundation in Science and Technology',
         gradeLabel: 'CGPA',
         grade: '4.0 / 4.0',
-        period: { start: 'August 2023', end: 'August 2024' },
+        period: { start: 'Aug. 2023', end: 'Aug. 2024' },
         logos: [
             {
                 name: 'Sunway College',
@@ -39,7 +39,7 @@ const educationData: Education[] = [
         programme: 'Sijil Pelajaran Malaysia (SPM)',
         gradeLabel: 'SPM',
         grade: '9A',
-        period: { start: 'January 2018', end: 'March 2023' },
+        period: { start: 'Jan. 2018', end: 'Mar. 2023' },
         logos: [
             {
                 name: 'Catholic High School, PJ (SMJK Katholik)',

@@ -5,8 +5,7 @@ const experienceData: Experience[] = [
         company: 'Teel',
         location: 'Bangsar, Kuala Lumpur',
         title: 'Software Engineering Intern',
-        period: { start: 'August 2026', end: 'Present' },
-        // One logo for every theme: the official white mark on the teal (#1A7488) background.
+        period: { start: 'Aug. 2026', end: 'Nov. 2026' },
         logo: { name: 'Teel', file: 'teel.svg', fullBleed: true },
         points: [
             'Prevented quote-engine crashes by adding panic recovery to 6 concurrent provider fan-outs, so malformed third-party responses no longer crash the process or disrupt in-flight payout requests.',
@@ -18,7 +17,7 @@ const experienceData: Experience[] = [
         company: 'Upwork',
         location: 'Remote',
         title: 'Freelance Web Scraper',
-        period: { start: 'January 2024', end: 'October 2025' },
+        period: { start: 'Jan. 2024', end: 'Oct. 2025' },
         logo: { name: 'Upwork', light: 'upwork.svg', dark: 'upwork.svg' },
         points: [
             'Built custom scraping scripts using Python (Selenium, Playwright, Beautiful Soup) to extract data from websites.',

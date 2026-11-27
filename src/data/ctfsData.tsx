@@ -4,7 +4,7 @@ import { Hackathon } from './types'
  * How many other CTFs you took part in that are NOT listed below (no result or photo to show).
  * Final shows them as a "+n more" tile after the listed ones. Set to 0 to hide the tile.
  */
-export const ctfsMore = 1
+export const ctfsMore = 0
 
 const ctfsData: Hackathon[] = [
     {

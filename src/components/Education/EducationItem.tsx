@@ -1,13 +1,7 @@
 import { useTheme } from '../../context/ThemeContext'
 import { getImage } from '../../lib/assets'
 import { logoFile } from '../../lib/logos'
-import type { DateRange, Education } from '../../data/types'
-
-/** "September 2024" -> "2024" */
-const yearOf = (value: string) => value.split(' ')[1] ?? value
-
-/** "2024 – Now" or "2023 – 2024" */
-const yearSpan = ({ start, end }: DateRange) => `${yearOf(start)} – ${end === 'Present' ? 'Now' : yearOf(end)}`
+import type { Education } from '../../data/types'
 
 function EducationItem({ name, programme, gradeLabel, grade, period, logos }: Education) {
     const { isLight } = useTheme()
@@ -25,7 +19,8 @@ function EducationItem({ name, programme, gradeLabel, grade, period, logos }: Ed
             </div>
 
             <div className="education-details">
-                <p className="year">{yearSpan(period)}</p>
+                <p className="year">{period.start} – {period.end}</p>
+                {period.note && <p className="year">{period.note}</p>}
                 <h3 className="programme">{programme}</h3>
                 <p className="school-name">{name}</p>
                 <p className="grade">{gradeLabel} {grade}</p>
