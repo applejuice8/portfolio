@@ -2,7 +2,7 @@ import { Profile } from './types'
 
 const profileData: Profile = {
     name: 'Colin Leong Hong Seng',
-    title: 'Software Engineering Intern @ Teel, Final Year Computer Science',
+    title: 'Final Year Computer Science @ Sunway University',
     tagline: 'Backend, cloud and security, seen as one system.',
     location: 'Selangor, Malaysia',
     availability: 'Open to internship · 25 Jan – 7 May 2027',
