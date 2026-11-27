@@ -19,8 +19,10 @@ function EducationItem({ name, programme, gradeLabel, grade, period, logos }: Ed
             </div>
 
             <div className="education-details">
-                <p className="year">{period.start} – {period.end}</p>
-                {period.note && <p className="year">{period.note}</p>}
+                <div className="education-period">
+                    <span className="education-dates">{period.start} – {period.end}</span>
+                    {period.note && <span className="education-note">{period.note}</span>}
+                </div>
                 <h3 className="programme">{programme}</h3>
                 <p className="school-name">{name}</p>
                 <p className="grade">{gradeLabel} {grade}</p>

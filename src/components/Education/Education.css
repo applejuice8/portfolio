@@ -36,12 +36,23 @@
     text-align: center;
 }
 
-.year {
-    font-size: 0.875rem;
-    font-weight: 600;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
+.education-period {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.5rem 0.75rem;
     color: var(--text-secondary);
+}
+
+.education-dates {
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
+.education-note {
+    font-size: 0.8125rem;
+    font-weight: 400;
 }
 
 .programme {
@@ -86,5 +97,9 @@
 
     .education-details {
         text-align: left;
+    }
+
+    .education-period {
+        justify-content: flex-start;
     }
 }
