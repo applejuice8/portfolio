@@ -31,8 +31,8 @@ const experienceData: Experience[] = [
             'Delivered clean, well-formatted datasets to clients using pandas',
         ],
         pointHighlights: [
-            ['custom scraping scripts', 'Python (Selenium, Playwright, Beautiful Soup)'],
-            ['clean, well-formatted datasets', 'pandas'],
+            ['Python (Selenium, Playwright, Beautiful Soup)'],
+            ['pandas'],
         ],
     },
 ]
