@@ -5,7 +5,7 @@ const profileData: Profile = {
     title: 'Software Engineering Intern @ Teel, Final Year Computer Science',
     tagline: 'Backend, cloud and security, seen as one system.',
     location: 'Selangor, Malaysia',
-    availability: 'Open to internship · Jan – Apr 2027',
+    availability: 'Open to internship · 25 Jan – 7 May 2027',
     about: [
         'I approach technology as a systems problem: understanding individual components, and how they interact with each other.',
         "I enjoy participating in Hackathons and CTFs. Hackathons push me to think beyond the code and consider the business problem I'm actually addressing, while CTFs push me to develop a security-first mindset around identifying and mitigating system vulnerabilities.",

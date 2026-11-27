@@ -61,6 +61,8 @@ export interface Experience {
     title: string
     period: DateRange
     points: string[]
+    /** Phrases to emphasize in each point, in the same order as points. */
+    pointHighlights?: string[][]
     logo?: AnyLogo
     link?: string
 }

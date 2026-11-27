@@ -6,7 +6,7 @@ const educationData: Education[] = [
         programme: 'Bachelor of Science (Honours) in Computer Science',
         gradeLabel: 'CGPA',
         grade: '3.98 / 4.0',
-        period: { start: 'Sept. 2024', end: 'Present', note: 'Expected: Sept. 2027' },
+        period: { start: 'Sept. 2024', end: 'Present', note: '(Expected: Sept. 2027)' },
         logos: [
             {
                 name: 'Sunway University',

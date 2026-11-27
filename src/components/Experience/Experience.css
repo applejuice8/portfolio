@@ -109,6 +109,10 @@
     color: var(--green);
 }
 
+.job-point-text {
+    min-width: 0;
+}
+
 @media (min-width: 640px) {
     .job {
         gap: 1.5rem;

@@ -13,7 +13,7 @@ const projectsData: Project[] = [
     {
         name: 'Spam Detection API',
         points: [
-            'A FastAPI backend serving a scikit-learn Naives Bayes classifier equipped with JWT, API key auth, Redis caching and Prometheus monitoring metrics',
+            'A FastAPI backend serving a scikit-learn Naive Bayes classifier equipped with JWT, API key auth, Redis caching and Prometheus monitoring metrics',
             'Deployed using Docker, Render, Upstash (Redis), Neon (Postgres) and Grafana Cloud',
         ],
         tags: ['Python', 'FastAPI', 'Scikit-learn', 'SQLAlchemy', 'Redis', 'Prometheus', 'Grafana', 'REST API', 'Machine Learning'],

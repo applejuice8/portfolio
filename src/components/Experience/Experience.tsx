@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { useTheme } from '../../context/ThemeContext'
 import { experienceData } from '../../data'
 import { getImage } from '../../lib/assets'
@@ -7,6 +8,29 @@ import Img from '../Img/Img'
 import './Experience.css'
 
 const lastJob = experienceData.length - 1
+
+function highlightPoint(point: string, phrases: string[]) {
+    const matches = phrases
+        .map((phrase) => ({ phrase, index: point.indexOf(phrase) }))
+        .filter((match) => match.index >= 0)
+        .sort((a, b) => a.index - b.index)
+
+    const parts: { text: string; highlighted: boolean }[] = []
+    let cursor = 0
+    for (const { phrase, index } of matches) {
+        if (index < cursor) continue
+        if (index > cursor) parts.push({ text: point.slice(cursor, index), highlighted: false })
+        parts.push({ text: phrase, highlighted: true })
+        cursor = index + phrase.length
+    }
+    if (cursor < point.length) parts.push({ text: point.slice(cursor), highlighted: false })
+
+    return parts.map((part, index) => (
+        <Fragment key={index}>
+            {part.highlighted ? <span className="highlight">{part.text}</span> : part.text}
+        </Fragment>
+    ))
+}
 
 /**
  * Experience as a connected feed: a large plain logo per job with a thin line down to the next one,
@@ -43,10 +67,12 @@ function Experience() {
                             <p className="job-period">{formatPeriod(job.period)}</p>
                         </div>
                         <ul className="job-points">
-                            {job.points.map((point) => (
+                            {job.points.map((point, pointIndex) => (
                                 <li key={point}>
                                     <i className="fa-solid fa-code-commit" aria-hidden="true"></i>
-                                    {point}
+                                    <span className="job-point-text">
+                                        {highlightPoint(point, job.pointHighlights?.[pointIndex] ?? [])}
+                                    </span>
                                 </li>
                             ))}
                         </ul>
