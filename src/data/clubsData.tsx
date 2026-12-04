@@ -1,23 +1,29 @@
 import { Club } from './types'
 
-/**
- * A club can hold several positions. Add a new object to `positions` when you get a new role.
- * Durations are counted as if today is the newest start date below, so a role starting soon already shows as current.
- */
 const clubsData: Club[] = [
     {
         name: 'AWS Student Builder Group - Sunway University',
         positions: [
             {
-                role: 'Executive of Event Management',
-                period: { start: 'Jan. 2026', end: 'Present' },
+                role: 'President',
+                period: { start: 'Dec. 2026', end: 'Present' },
             },
-            // {
-            //     role: 'President',
-            //     period: { start: 'December 2026', end: 'Present' },
-            // },
+            {
+                role: 'Executive of Event Management',
+                period: { start: 'Jan. 2026', end: 'Nov. 2026' },
+            },
         ],
         logo: { name: 'AWS SBG', light: 'aws-sbg.svg', dark: 'aws-sbg.svg' },
+    },
+    {
+        name: 'Sunway Cybersecurity Club',
+        positions: [
+            {
+                role: 'Events Director',
+                period: { start: 'Dec. 2026', end: 'Present' },
+            },
+        ],
+        logo: { name: 'CSC', file: 'csc.jpeg' },
     },
     {
         name: 'Sunway Tech Club',
@@ -34,7 +40,7 @@ const clubsData: Club[] = [
         positions: [
             {
                 role: 'Tech Executive',
-                period: { start: 'Oct. 2026', end: 'Nov. 2026' },
+                period: { start: 'Oct. 2025', end: 'Nov. 2026' },
             },
         ],
         logo: { name: 'SAIBC', file: 'saibc.png' },
